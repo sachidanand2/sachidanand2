@@ -28,7 +28,7 @@
 class Sachidanand:
     def __init__(self):
         self.name           = "Sachidanand S"
-        self.username       = "sachidanand-s"
+        self.username       = "sachidanand2"
         self.location       = "Coimbatore, Tamil Nadu, India 🇮🇳"
         self.email          = "sp.sachinsasikumar@gmail.com"
         self.degree         = "B.Sc. Computer Science (2026)"
@@ -111,7 +111,7 @@ print(me.motto())
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/sachidanand-s">
+  <a href="https://github.com/sachidanand2">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sachidanand-s&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="Sachidanand's GitHub Stats"/>
   </a>
   <a href="https://github.com/sachidanand-s">
