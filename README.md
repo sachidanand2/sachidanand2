@@ -10,7 +10,7 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=sachidanand-s&style=flat-square&color=70a5fd&label=Profile+Views" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/sachidanand-s?style=flat-square&color=bf91f3&label=Followers&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/sachidanand2?style=flat-square&color=bf91f3&label=Followers&logo=github&logoColor=white" alt="Followers" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20SOC-70a5fd?style=flat-square" alt="Focus" />
   <img src="https://img.shields.io/badge/Location-Coimbatore%2C%20India-38bdae?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 </div>
